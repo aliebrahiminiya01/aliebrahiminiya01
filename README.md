@@ -16,9 +16,9 @@ I'm Ali, a computer engineering student at Urmia University. I work on machine l
   1,040 TCGA LGG + GBM patients. Cox model C-index 0.81 and integrated Brier score 0.118 on a held-out test set;
   random survival forest and gradient boosting did not beat it.
 - **[Automatic vs. expert masks for radiomics](https://github.com/aliebrahiminiya01/glioma-pipeline)** —
-  the three projects above joined into one pipeline (U-Net mask → radiomics → grade and survival), with the
-  U-Net retrained in 3 folds. Grade AUC 0.92 with U-Net masks vs 0.95 with expert masks, but 0.85 when a model
-  trained on expert masks is applied to U-Net masks.
+  U-Net segmentation, radiomics, grade and survival on BraTS 2020 (369 patients). In nested patient-level
+  cross-validation, grade AUC was 0.886 with U-Net training and test masks, 0.846 with expert training masks
+  and U-Net test masks, and 0.951 with expert masks at both stages.
 - **[Meal no-show prediction](https://github.com/aliebrahiminiya01/uni_restaurant_project_demo)** —
   which university restaurant reservations go uncollected. A leakage-free student-history feature and a
   time-based split took ROC AUC from 0.55 to 0.66.
