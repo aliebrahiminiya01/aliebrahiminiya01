@@ -1,39 +1,33 @@
 ### Ali EbrahimiNiya
 
-I'm Ali, a computer engineering student at Urmia University. I work on machine learning and medical imaging.
+I'm a computer engineering student at Urmia University in Iran. I study how image acquisition and segmentation affect predictions from MRI and CT scans.
 
-[Website](https://aliebrahiminiya01.github.io) · [LinkedIn](https://www.linkedin.com/in/aliebrahiminiya) · [ali.ebrahiminiya.01@gmail.com](mailto:ali.ebrahiminiya.01@gmail.com)
+[Portfolio](https://aliebrahiminiya01.github.io/) · [LinkedIn](https://www.linkedin.com/in/aliebrahiminiya/) · [ali.ebrahiminiya.01@gmail.com](mailto:ali.ebrahiminiya.01@gmail.com)
 
-#### Selected work
+#### Medical imaging and machine learning
 
-- **[Brain tumor segmentation in MRI](https://github.com/aliebrahiminiya01/brain-tumor-segmentation-unet)** —
-  2D U-Net (PyTorch, MONAI) trained on 338 of 484 patients. Pooled 2D Dice on selected slices from 74 test
-  patients was 0.903 / 0.860 / 0.851 for whole tumor, tumor core and enhancing tumor.
-- **[Glioma grade prediction with radiomics](https://github.com/aliebrahiminiya01/glioma-grade-radiomics)** —
-  LGG vs HGG on BraTS 2020 (369 patients). Shape and volume features reached ROC AUC 0.95 in CV and 0.93
-  in an exploratory 39-patient comparison. Intensity and texture distinguished CBICA from TCIA at AUC 0.99.
-- **[Glioma survival analysis](https://github.com/aliebrahiminiya01/glioma-survival)** —
-  1,040 TCGA LGG + GBM patients. Cox model C-index 0.81 and integrated Brier score 0.118 on a held-out test set;
-  random survival forest and gradient boosting did not beat it.
-- **[Automatic vs. expert masks for radiomics](https://github.com/aliebrahiminiya01/glioma-pipeline)** —
-  U-Net segmentation, radiomics, grade and survival on BraTS 2020 (369 patients). In nested patient-level
-  cross-validation, grade AUC was 0.886 with U-Net training and test masks, 0.846 with expert training masks
-  and U-Net test masks, and 0.951 with expert masks at both stages.
-- **[Meal no-show prediction](https://github.com/aliebrahiminiya01/uni_restaurant_project_demo)** —
-  pickup history from earlier days and a chronological train/validation/test split. On 10,471 final test
-  reservations, the selected model reached ROC AUC 0.633 and no-show average precision 0.266.
-- **[Hotel booking analysis](https://github.com/aliebrahiminiya01/Hotel_Project)** —
-  Analysis of 119,390 booking rows. Removing 31,994 identical rows changed the overall cancellation rate
-  from 37.04% to 27.49%.
-- **[Loan approval prediction](https://github.com/aliebrahiminiya01/Loan_Qualification)** —
-  two scikit-learn models in a Tkinter app; when they disagree, a person decides.
+- **[Automatic vs. expert tumor masks](https://github.com/aliebrahiminiya01/glioma-pipeline)**<br>
+  I compared three combinations of training and test masks in nested cross-validation on 369 BraTS patients. With U-Net masks at test time, grade AUC was 0.886 when I trained on U-Net masks and 0.846 when I trained on expert masks. Using expert masks at both stages gave 0.951.
+- **[LUMIERE · Progression at the next MRI visit](https://github.com/aliebrahiminiya01/lumiere-next-visit-progression)**<br>
+  Across 339 visit windows from 76 patients, adding the change in enhancing tumor volume to the latest volume shifted ROC AUC from 0.6729 to 0.6745. The 95% patient bootstrap interval for the difference included zero.
+- **[KiTS23 · CT slice spacing and kidney segmentation](https://github.com/aliebrahiminiya01/kits23-ct-spacing)**<br>
+  I ran TotalSegmentator on 20 CT scans at two slice spacings. In 18 non-pilot cases, doubling slice spacing reduced mean 3D Dice from 0.8547 to 0.8443 and cut CPU time by 2.10 seconds per scan on my MacBook Air M2.
+- **[Glioma grade prediction with radiomics](https://github.com/aliebrahiminiya01/glioma-grade-radiomics)**<br>
+  Among high-grade gliomas, intensity and texture features distinguished two data sources with AUC 0.99. I tested grade prediction separately on 39 patients from sources that included both grades. Shape and volume features reached AUC 0.93 in that exploratory comparison.
+- **[Brain tumor segmentation in MRI](https://github.com/aliebrahiminiya01/brain-tumor-segmentation-unet)**<br>
+  I trained a 2D U-Net on 338 patients. On selected slices from 74 held-out patients, pooled Dice was 0.903 for whole tumor, 0.860 for tumor core and 0.851 for enhancing tumor.
+- **[Glioma survival analysis](https://github.com/aliebrahiminiya01/glioma-survival)**<br>
+  I compared Cox regression, random survival forests and gradient boosting on 1,040 TCGA patients. The Cox model reached Uno's C-index of 0.81 and an integrated Brier score of 0.118 on the test set.
 
-#### Other projects
+#### Applied machine learning and software
 
-- **[Daymark](https://github.com/aliebrahiminiya01/Daymark)** — task manager and planner for Android (Python, Qt, SQLite), 46 tests and CI.
-- **[Repair shop manager](https://github.com/aliebrahiminiya01/RepairShop)** — Persian right-to-left desktop software with Jalali dates and PDF invoices.
-- **[Writing Exercise Studio](https://github.com/aliebrahiminiya01/writing_exercise_app)** — desktop app for writing practice.
+- **[Daymark](https://github.com/aliebrahiminiya01/Daymark)** is an Android planner built with Python, Qt and SQLite, with 46 automated tests and continuous integration.
+- **[Meal no-show prediction](https://github.com/aliebrahiminiya01/uni_restaurant_project_demo)** uses pickup history from earlier days. On 10,471 later reservations, the model reached ROC AUC 0.633 and average precision 0.266.
+- **[Hotel booking analysis](https://github.com/aliebrahiminiya01/Hotel_Project)** examines how duplicate records affected the estimated cancellation rate across 119,390 bookings.
+- **[Loan approval prediction](https://github.com/aliebrahiminiya01/Loan_Qualification)** compares two scikit-learn models in a desktop app and flags disagreements for manual review.
+- **[Repair shop manager](https://github.com/aliebrahiminiya01/RepairShop)** supports Persian text, Jalali dates and PDF invoices.
+- **[Writing Exercise Studio](https://github.com/aliebrahiminiya01/writing_exercise_app)** is a desktop app for timed writing practice.
 
 #### Tools
 
-Python, PyTorch, MONAI, scikit-learn, PyRadiomics, lifelines, scikit-survival, pandas, NumPy, SQL, Matplotlib, Jupyter, Git.
+Python, PyTorch, MONAI, scikit-learn, PyRadiomics, NiBabel, lifelines, scikit-survival, pandas, NumPy, SQL, Matplotlib, Jupyter, Git.
